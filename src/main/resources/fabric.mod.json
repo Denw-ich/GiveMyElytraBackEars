@@ -1,0 +1,36 @@
+{
+    "schemaVersion":  1,
+    "id":  "give-my-elytra-back-ears",
+    "version":  "${version}",
+    "name":  "Give My Elytra Back, Ears!",
+    "description":  "Makes vanilla elytra and Ears elements render together. Per-player and global settings with an in-game GUI.",
+    "authors":  [
+                    "Denw_ich"
+                ],
+    "license":  "MIT",
+    "environment":  "client",
+    "entrypoints":  {
+                        "client":  [
+                                       "com.gmebe.GmebeClient"
+                                   ],
+                        "modmenu":  [
+                                        "com.gmebe.compat.GmebeModMenu"
+                                    ]
+                    },
+    "mixins":  [
+                   "give-my-elytra-back-ears.mixins.json"
+               ],
+    "depends":  {
+                    "fabricloader":  "\u003e=0.20.1",
+                    "minecraft": ">=26.2 <27.0",
+                    "java":  "\u003e=25",
+                    "fabric-api":  "*"
+                },
+    "recommends":  {
+                       "ears":  "*"
+                   },
+    "suggests":  {
+                     "modmenu":  "*"
+                 },
+    "icon":  "assets/give-my-elytra-back-ears/icon.png"
+}

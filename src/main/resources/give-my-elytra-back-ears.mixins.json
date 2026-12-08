@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.gmebe.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"plugin": "com.gmebe.mixin.GmebeMixinPlugin",
+	"client": [
+		"MixinAvatarRenderState",
+		"MixinAvatarRenderer",
+		"MixinWingsLayer",
+		"MixinEarsCommon"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
